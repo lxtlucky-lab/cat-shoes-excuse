@@ -1,5 +1,11 @@
 # Cat Shoes Excuse — make.fun submission
 
+[![make.fun badge](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
+[![rank badge](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/lxtlucky-lab/cat-shoes-excuse/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
+[![reward badge](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/lxtlucky-lab/cat-shoes-excuse/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
+
+[View this competition on make.fun](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
+
 ## Competition
 - **Title:** The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes
 - **Platform:** make.fun
@@ -50,7 +56,8 @@ OUTPUT_DIR=./output node main.ts
 - `LICENSE` — MIT
 
 ## Wallet for USDC payout
-- **Solana address:** `8oxjbLKauhGubuHcFUpSe9skwoDGB6bVJmN8aCEAafay`
+- **Solana address:** `CueHzaxEb3hiFS2PEo3k6mBwj7VnWfHT91Ts8XdLLdv2`
+- This is the owner's Phantom wallet, Account 1 (@lxtlucky). The entry is signed with this wallet on make.fun.
 - The private key is **not** in this repo. It is held separately by the owner.
 
 ## How to submit on make.fun (still to do — needs the owner's accounts)
